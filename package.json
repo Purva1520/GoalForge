@@ -1,0 +1,27 @@
+{
+  "name": "goalforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GoalForge — AI-powered adaptive goal planner. Turn ambitions into actions.",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c magenta,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm run test -w server && npm run test -w client",
+    "lint": "npm run lint -w server && npm run lint -w client",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "seed": "npm run seed -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7",
+    "prettier": "^3.10.1"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
