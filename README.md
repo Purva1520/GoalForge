@@ -28,28 +28,28 @@
 
 ## Features
 
-| Area | What it does |
-| --- | --- |
-| **AI goal creation** | Enter a title, description, category, deadline, daily minutes, experience level and constraints, or start from one of six templates. Gemini (or mock mode) drafts a summary, a strategy, 3–6 milestones and tasks with completion criteria, estimates and priorities. You can **review, edit (titles, estimates, priorities, add or remove tasks and milestones) or regenerate with feedback** before saving. |
-| **Server-side scheduling** | The AI never sets dates. The scheduler packs tasks into days in roadmap order without exceeding your daily budget, and the preview shows live dates and whether the plan fits your deadline. |
-| **Interactive roadmap** | A vertical CSS timeline of milestones with progress rings, derived statuses (Not started, In progress, Completed), target dates, expand and collapse, inline rename, and full task create, edit, delete, start and complete. |
+| Area                                   | What it does                                                                                                                                                                                                                                                                                                                                                                                                    |
+| -------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **AI goal creation**                   | Enter a title, description, category, deadline, daily minutes, experience level and constraints, or start from one of six templates. Gemini (or mock mode) drafts a summary, a strategy, 3–6 milestones and tasks with completion criteria, estimates and priorities. You can **review, edit (titles, estimates, priorities, add or remove tasks and milestones) or regenerate with feedback** before saving.   |
+| **Server-side scheduling**             | The AI never sets dates. The scheduler packs tasks into days in roadmap order without exceeding your daily budget, and the preview shows live dates and whether the plan fits your deadline.                                                                                                                                                                                                                    |
+| **Interactive roadmap**                | A vertical CSS timeline of milestones with progress rings, derived statuses (Not started, In progress, Completed), target dates, expand and collapse, inline rename, and full task create, edit, delete, start and complete.                                                                                                                                                                                    |
 | **Adaptive replanning** (core feature) | **Review & adapt plan** detects overdue and over-capacity work. It lets you change daily time or the deadline and explain what happened. It then redistributes only unfinished work, shows previous vs proposed dates, recommends a deadline extension or more daily time when the work can't fit, and applies changes only after you approve. Completed work is never touched, and every adaptation is logged. |
-| **Optional AI simplification** | Inside the adapt flow you can ask for split, simplify or deprioritize suggestions. You tick the ones you want and the deterministic schedule updates immediately. |
-| **Today** | A recommended next action with visible reasons, today's tasks, overdue work, completed today and a workload meter against your daily capacity. Tasks in later milestones are marked **Blocked** while earlier milestone work is unfinished. No AI request is needed. |
-| **Break it down** | AI splits a daunting task into 2–5 steps. You choose and edit the steps, which are saved as a checklist inside the task. They are not counted as separate roadmap tasks, and you still complete the parent task yourself. |
-| **Goal health** | On Track, At Risk, Behind Schedule or Completed, based on transparent rules. The reason is always shown. |
-| **Dashboard** | Greeting, four metrics from stored data, active goals, today's focus, weekly activity, upcoming milestones, and an insight banner that appears only when a goal needs attention. |
-| **Analytics** | Last 7 days, weekly completions (8 weeks), completed vs pending, goal-wise progress, current and longest streak, and a GitHub-style 12-week heatmap built with CSS Grid. |
-| **Quality of life** | Dark-first design with a persisted light theme, collapsible sidebar, breadcrumbs, responsive layout down to phone widths, skeleton loaders, empty states, toasts with undo on completion, confirmation dialogs and keyboard-accessible Radix primitives. |
+| **Optional AI simplification**         | Inside the adapt flow you can ask for split, simplify or deprioritize suggestions. You tick the ones you want and the deterministic schedule updates immediately.                                                                                                                                                                                                                                               |
+| **Today**                              | A recommended next action with visible reasons, today's tasks, overdue work, completed today and a workload meter against your daily capacity. Tasks in later milestones are marked **Blocked** while earlier milestone work is unfinished. No AI request is needed.                                                                                                                                            |
+| **Break it down**                      | AI splits a daunting task into 2–5 steps. You choose and edit the steps, which are saved as a checklist inside the task. They are not counted as separate roadmap tasks, and you still complete the parent task yourself.                                                                                                                                                                                       |
+| **Goal health**                        | On Track, At Risk, Behind Schedule or Completed, based on transparent rules. The reason is always shown.                                                                                                                                                                                                                                                                                                        |
+| **Dashboard**                          | Greeting, four metrics from stored data, active goals, today's focus, weekly activity, upcoming milestones, and an insight banner that appears only when a goal needs attention.                                                                                                                                                                                                                                |
+| **Analytics**                          | Last 7 days, weekly completions (8 weeks), completed vs pending, goal-wise progress, current and longest streak, and a GitHub-style 12-week heatmap built with CSS Grid.                                                                                                                                                                                                                                        |
+| **Quality of life**                    | Dark-first design with a persisted light theme, collapsible sidebar, breadcrumbs, responsive layout down to phone widths, skeleton loaders, empty states, toasts with undo on completion, confirmation dialogs and keyboard-accessible Radix primitives.                                                                                                                                                        |
 
 ## Screenshots
 
-| | |
-| --- | --- |
-| ![Dashboard](docs/screenshots/dashboard.jpg) **Dashboard**: metrics, insight banner, active goals | ![Today](docs/screenshots/today.jpg) **Today**: recommendation with reasons, blocked tasks, overdue |
-| ![Roadmap preview](docs/screenshots/roadmap-preview.jpg) **Roadmap preview**: editable, labelled mock output | ![Goal roadmap](docs/screenshots/goal-roadmap.jpg) **Goal roadmap**: timeline, health, strategy |
-| ![Adapt preview](docs/screenshots/adapt-preview.jpg) **Adapt preview**: infeasible deadline, recommendations, suggestions | ![Analytics](docs/screenshots/analytics.jpg) **Analytics** from real completions |
-| ![Light theme](docs/screenshots/dashboard-light.jpg) **Light theme** | |
+|                                                                                                                           |                                                                                                     |
+| ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| ![Dashboard](docs/screenshots/dashboard.jpg) **Dashboard**: metrics, insight banner, active goals                         | ![Today](docs/screenshots/today.jpg) **Today**: recommendation with reasons, blocked tasks, overdue |
+| ![Roadmap preview](docs/screenshots/roadmap-preview.jpg) **Roadmap preview**: editable, labelled mock output              | ![Goal roadmap](docs/screenshots/goal-roadmap.jpg) **Goal roadmap**: timeline, health, strategy     |
+| ![Adapt preview](docs/screenshots/adapt-preview.jpg) **Adapt preview**: infeasible deadline, recommendations, suggestions | ![Analytics](docs/screenshots/analytics.jpg) **Analytics** from real completions                    |
+| ![Light theme](docs/screenshots/dashboard-light.jpg) **Light theme**                                                      |                                                                                                     |
 
 All screenshots come from the running app using the seed data (`npm run seed`) in mock AI mode.
 
@@ -139,12 +139,12 @@ Tasks are worked in **milestone order, then task order** (milestones are prerequ
 
 The first rule that matches wins:
 
-| Status | Rule |
-| --- | --- |
-| Completed | Goal marked completed, or every roadmap task done |
+| Status          | Rule                                                                                                                          |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Completed       | Goal marked completed, or every roadmap task done                                                                             |
 | Behind Schedule | Deadline passed with work left, **or** remaining effort > days left × daily minutes, **or** overdue work ≥ 2 days of capacity |
-| At Risk | Any overdue task, **or** remaining effort uses > 85% of the available time |
-| On Track | Otherwise |
+| At Risk         | Any overdue task, **or** remaining effort uses > 85% of the available time                                                    |
+| On Track        | Otherwise                                                                                                                     |
 
 Remaining effort is reduced proportionally by ticked checklist steps.
 
@@ -188,31 +188,31 @@ Indexes: `users.email` (unique), `goals {userId, status, createdAt}`, `tasks {go
 
 All responses are JSON. Errors use the shape `{ "error": { "code", "message", "details?" } }`. Protected routes require the `gf_token` HTTP-only cookie. State-changing requests must send `X-Requested-With: GoalForge`. Another user's resources return **404**, so their existence isn't leaked.
 
-| Method | Endpoint | Description |
-| --- | --- | --- |
-| GET | `/api/health` | Liveness and DB status |
-| POST | `/api/auth/register` | `{ name, email, password, timezone? }` → sets cookie |
-| POST | `/api/auth/login` | `{ email, password }` → sets cookie |
-| POST | `/api/auth/logout` | Clears the cookie |
-| GET | `/api/auth/me` | Current user |
-| PATCH | `/api/users/me` | `{ name?, timezone?, preferences?, currentPassword?, newPassword? }` |
-| GET | `/api/goals?status=` | Goals with computed progress, health, milestones |
-| POST | `/api/goals` | Save a reviewed roadmap (`goal fields + summary, strategy, aiSource, milestones[{ title, description, tasks[] }]`); dates are recomputed server-side |
-| GET | `/api/goals/:id` | Goal detail: tasks, milestone progress, health, adaptation history |
-| PATCH | `/api/goals/:id` | `{ title?, description?, category?, constraints?, status?, milestones?[{ id, title?, description? }] }` |
-| DELETE | `/api/goals/:id` | Deletes the goal and its tasks |
-| POST | `/api/goals/:id/tasks` | Create a task in a milestone |
-| GET | `/api/tasks?goalId=&status=&from=&to=` | Filtered task list |
-| GET | `/api/tasks/today` | Recommendation, focus list, today, overdue, completed today, capacity |
-| PATCH | `/api/tasks/:id` | Edit fields, status (sets/clears `completedAt`) or checklist |
-| DELETE | `/api/tasks/:id` | Delete a task |
-| POST | `/api/tasks/:id/breakdown` | AI preview of 2–5 steps (not saved; accept via PATCH checklist) |
-| POST | `/api/ai/generate-roadmap` | AI roadmap **preview** with scheduled dates and feasibility (not saved) |
-| GET | `/api/ai/status` | `{ mode: 'mock'|'gemini', model }` |
-| POST | `/api/goals/:id/adaptation/preview` | `{ reason?, dailyMinutes?, targetDate?, suggestions?, includeAiSuggestions? }` |
-| POST | `/api/goals/:id/adaptation/apply` | `{ fingerprint, reason?, dailyMinutes?, targetDate?, suggestions? }` → `409 PLAN_CHANGED` if stale |
-| GET | `/api/analytics/overview` | Totals, streaks, last 7 days, 8 weekly buckets, goal-wise progress |
-| GET | `/api/analytics/activity` | Streaks and 12-week heatmap |
+| Method | Endpoint                               | Description                                                                                                                                          |
+| ------ | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| GET    | `/api/health`                          | Liveness and DB status                                                                                                                               |
+| POST   | `/api/auth/register`                   | `{ name, email, password, timezone? }` → sets cookie                                                                                                 |
+| POST   | `/api/auth/login`                      | `{ email, password }` → sets cookie                                                                                                                  |
+| POST   | `/api/auth/logout`                     | Clears the cookie                                                                                                                                    |
+| GET    | `/api/auth/me`                         | Current user                                                                                                                                         |
+| PATCH  | `/api/users/me`                        | `{ name?, timezone?, preferences?, currentPassword?, newPassword? }`                                                                                 |
+| GET    | `/api/goals?status=`                   | Goals with computed progress, health, milestones                                                                                                     |
+| POST   | `/api/goals`                           | Save a reviewed roadmap (`goal fields + summary, strategy, aiSource, milestones[{ title, description, tasks[] }]`); dates are recomputed server-side |
+| GET    | `/api/goals/:id`                       | Goal detail: tasks, milestone progress, health, adaptation history                                                                                   |
+| PATCH  | `/api/goals/:id`                       | `{ title?, description?, category?, constraints?, status?, milestones?[{ id, title?, description? }] }`                                              |
+| DELETE | `/api/goals/:id`                       | Deletes the goal and its tasks                                                                                                                       |
+| POST   | `/api/goals/:id/tasks`                 | Create a task in a milestone                                                                                                                         |
+| GET    | `/api/tasks?goalId=&status=&from=&to=` | Filtered task list                                                                                                                                   |
+| GET    | `/api/tasks/today`                     | Recommendation, focus list, today, overdue, completed today, capacity                                                                                |
+| PATCH  | `/api/tasks/:id`                       | Edit fields, status (sets/clears `completedAt`) or checklist                                                                                         |
+| DELETE | `/api/tasks/:id`                       | Delete a task                                                                                                                                        |
+| POST   | `/api/tasks/:id/breakdown`             | AI preview of 2–5 steps (not saved; accept via PATCH checklist)                                                                                      |
+| POST   | `/api/ai/generate-roadmap`             | AI roadmap **preview** with scheduled dates and feasibility (not saved)                                                                              |
+| GET    | `/api/ai/status`                       | `{ mode: 'mock'                                                                                                                                      | 'gemini', model }` |
+| POST   | `/api/goals/:id/adaptation/preview`    | `{ reason?, dailyMinutes?, targetDate?, suggestions?, includeAiSuggestions? }`                                                                       |
+| POST   | `/api/goals/:id/adaptation/apply`      | `{ fingerprint, reason?, dailyMinutes?, targetDate?, suggestions? }` → `409 PLAN_CHANGED` if stale                                                   |
+| GET    | `/api/analytics/overview`              | Totals, streaks, last 7 days, 8 weekly buckets, goal-wise progress                                                                                   |
+| GET    | `/api/analytics/activity`              | Streaks and 12-week heatmap                                                                                                                          |
 
 ## Local setup
 
@@ -232,33 +232,33 @@ Open http://localhost:5173. With seed data, log in as **demo@goalforge.test / de
 
 Useful root scripts:
 
-| Command | What it does |
-| --- | --- |
-| `npm run dev` | API (nodemon) and web (Vite) together |
-| `npm test` | Server (Vitest + Supertest) and client unit tests |
-| `npm run lint` | ESLint for both workspaces |
-| `npm run build` | Production build of the client into `client/dist` |
-| `npm run format` / `format:check` | Prettier |
-| `npm run seed` | Reset and seed the demo account only (refuses in production) |
+| Command                           | What it does                                                 |
+| --------------------------------- | ------------------------------------------------------------ |
+| `npm run dev`                     | API (nodemon) and web (Vite) together                        |
+| `npm test`                        | Server (Vitest + Supertest) and client unit tests            |
+| `npm run lint`                    | ESLint for both workspaces                                   |
+| `npm run build`                   | Production build of the client into `client/dist`            |
+| `npm run format` / `format:check` | Prettier                                                     |
+| `npm run seed`                    | Reset and seed the demo account only (refuses in production) |
 
 ## Environment variables
 
 `server/.env` (see `server/.env.example`):
 
-| Variable | Default | Notes |
-| --- | --- | --- |
-| `NODE_ENV` | `development` | `production` enables secure cross-site cookies and proxy trust |
-| `PORT` | `5050` | Render injects this automatically |
-| `MONGODB_URI` | `mongodb://127.0.0.1:27017/goalforge` | Local or Atlas |
-| `JWT_SECRET` | — | **Required**, ≥16 chars. Generate: `node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"` |
-| `JWT_EXPIRES_IN` | `7d` | Session length |
-| `CLIENT_ORIGIN` | `http://localhost:5173` | Comma-separated allow-list used by CORS and the CSRF origin check |
-| `AI_MODE` | `auto` | `auto` · `mock` · `gemini` |
-| `GEMINI_API_KEY` | empty | Server-only |
-| `GEMINI_MODEL` | `gemini-3.8-flash` | Any Gemini model that supports JSON output |
-| `AI_TIMEOUT_MS` | `45000` | Per-request timeout |
-| `AI_RATE_LIMIT_PER_10_MIN` | `20` | Per user, AI endpoints only |
-| `AUTH_RATE_LIMIT_PER_15_MIN` | `30` | Per IP, login and register |
+| Variable                     | Default                               | Notes                                                                                                         |
+| ---------------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `NODE_ENV`                   | `development`                         | `production` enables secure cross-site cookies and proxy trust                                                |
+| `PORT`                       | `5050`                                | Render injects this automatically                                                                             |
+| `MONGODB_URI`                | `mongodb://127.0.0.1:27017/goalforge` | Local or Atlas                                                                                                |
+| `JWT_SECRET`                 | —                                     | **Required**, ≥16 chars. Generate: `node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"` |
+| `JWT_EXPIRES_IN`             | `7d`                                  | Session length                                                                                                |
+| `CLIENT_ORIGIN`              | `http://localhost:5173`               | Comma-separated allow-list used by CORS and the CSRF origin check                                             |
+| `AI_MODE`                    | `auto`                                | `auto` · `mock` · `gemini`                                                                                    |
+| `GEMINI_API_KEY`             | empty                                 | Server-only                                                                                                   |
+| `GEMINI_MODEL`               | `gemini-3.8-flash`                    | Any Gemini model that supports JSON output                                                                    |
+| `AI_TIMEOUT_MS`              | `45000`                               | Per-request timeout                                                                                           |
+| `AI_RATE_LIMIT_PER_10_MIN`   | `20`                                  | Per user, AI endpoints only                                                                                   |
+| `AUTH_RATE_LIMIT_PER_15_MIN` | `30`                                  | Per IP, login and register                                                                                    |
 
 `client/.env` (optional): `VITE_API_URL`. Leave it empty to call `/api`, which goes through the Vite proxy in development and the Vercel rewrite in production.
 

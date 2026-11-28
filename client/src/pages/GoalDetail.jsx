@@ -19,7 +19,8 @@ import { useApi } from '../hooks/useApi.js';
 import { useDocumentTitle } from '../hooks/useDocumentTitle.js';
 import { usePageCrumb } from '../context/LayoutContext.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
-import { Button, buttonVariants } from '../components/ui/button.jsx';
+import { Button } from '../components/ui/button.jsx';
+import { buttonVariants } from '../components/ui/button-variants.js';
 import { Card, CardBody, CardHeader } from '../components/ui/card.jsx';
 import { Progress } from '../components/ui/progress.jsx';
 import { Badge } from '../components/ui/badge.jsx';
@@ -35,7 +36,8 @@ import {
   DropdownSeparator,
   DropdownTrigger,
 } from '../components/ui/dropdown.jsx';
-import { HealthBadge, HEALTH_META } from '../components/goals/HealthBadge.jsx';
+import { HealthBadge } from '../components/goals/HealthBadge.jsx';
+import { HEALTH_META } from '../components/goals/healthMeta.js';
 import { AiSourceBadge } from '../components/goals/AiSourceBadge.jsx';
 import { MilestoneTimeline } from '../components/roadmap/MilestoneTimeline.jsx';
 import { AdaptPlanDialog } from '../components/roadmap/AdaptPlanDialog.jsx';

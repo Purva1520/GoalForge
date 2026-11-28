@@ -4,7 +4,7 @@ import { AlertTriangle, CalendarCheck2, CheckCircle2, Clock, Plus, Sun } from 'l
 import { api } from '../services/api.js';
 import { useApi } from '../hooks/useApi.js';
 import { useDocumentTitle } from '../hooks/useDocumentTitle.js';
-import { buttonVariants } from '../components/ui/button.jsx';
+import { buttonVariants } from '../components/ui/button-variants.js';
 import { Card, CardHeader } from '../components/ui/card.jsx';
 import { Progress } from '../components/ui/progress.jsx';
 import { EmptyState, ErrorState } from '../components/ui/misc.jsx';

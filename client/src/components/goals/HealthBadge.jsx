@@ -1,13 +1,6 @@
-import { AlertTriangle, CheckCircle2, CircleDot, TrendingDown } from 'lucide-react';
 import { Badge } from '../ui/badge.jsx';
 import { Tooltip } from '../ui/tooltip.jsx';
-
-export const HEALTH_META = {
-  on_track: { label: 'On Track', tone: 'success', icon: CircleDot },
-  at_risk: { label: 'At Risk', tone: 'warning', icon: AlertTriangle },
-  behind: { label: 'Behind Schedule', tone: 'danger', icon: TrendingDown },
-  completed: { label: 'Completed', tone: 'primary', icon: CheckCircle2 },
-};
+import { HEALTH_META } from './healthMeta.js';
 
 export function HealthBadge({ health, showTooltip = true, className }) {
   const status = typeof health === 'string' ? health : health?.status;

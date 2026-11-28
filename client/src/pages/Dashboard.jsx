@@ -15,7 +15,7 @@ import { api } from '../services/api.js';
 import { useApi } from '../hooks/useApi.js';
 import { useDocumentTitle } from '../hooks/useDocumentTitle.js';
 import { useAuth } from '../context/AuthContext.jsx';
-import { buttonVariants } from '../components/ui/button.jsx';
+import { buttonVariants } from '../components/ui/button-variants.js';
 import { Card, CardBody, CardHeader } from '../components/ui/card.jsx';
 import { ErrorState } from '../components/ui/misc.jsx';
 import { Skeleton } from '../components/ui/skeleton.jsx';

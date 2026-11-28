@@ -5,7 +5,7 @@ import { api } from '../services/api.js';
 import { useApi } from '../hooks/useApi.js';
 import { useDocumentTitle } from '../hooks/useDocumentTitle.js';
 import { useAuth } from '../context/AuthContext.jsx';
-import { buttonVariants } from '../components/ui/button.jsx';
+import { buttonVariants } from '../components/ui/button-variants.js';
 import { EmptyState, ErrorState, Segmented } from '../components/ui/misc.jsx';
 import { Skeleton } from '../components/ui/skeleton.jsx';
 import { GoalCard } from '../components/goals/GoalCard.jsx';

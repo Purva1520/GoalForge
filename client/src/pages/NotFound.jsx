@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Compass } from 'lucide-react';
-import { buttonVariants } from '../components/ui/button.jsx';
+import { buttonVariants } from '../components/ui/button-variants.js';
 import { EmptyState } from '../components/ui/misc.jsx';
 import { useDocumentTitle } from '../hooks/useDocumentTitle.js';
 

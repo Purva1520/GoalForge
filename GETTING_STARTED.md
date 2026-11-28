@@ -6,11 +6,11 @@ Someone shared GoalForge with you. Follow these steps once and you'll have the a
 
 ## 1. Install the prerequisites
 
-| Tool | Version | Check with | Get it |
-| --- | --- | --- | --- |
-| **Node.js** | 20.19 or newer (22 LTS recommended) | `node -v` | https://nodejs.org |
-| **npm** | Comes with Node | `npm -v` | — |
-| **MongoDB** | 7 or 8 (local) **or** a free MongoDB Atlas cluster | `mongosh --eval "db.runCommand({ping:1})"` | See step 3 |
+| Tool        | Version                                            | Check with                                 | Get it             |
+| ----------- | -------------------------------------------------- | ------------------------------------------ | ------------------ |
+| **Node.js** | 20.19 or newer (22 LTS recommended)                | `node -v`                                  | https://nodejs.org |
+| **npm**     | Comes with Node                                    | `npm -v`                                   | —                  |
+| **MongoDB** | 7 or 8 (local) **or** a free MongoDB Atlas cluster | `mongosh --eval "db.runCommand({ping:1})"` | See step 3         |
 
 Git is optional. You only need it if you received a repository link instead of a zip file.
 
@@ -32,12 +32,15 @@ Then open a terminal **in the project's root folder**. This is the folder that c
 ### Option A: MongoDB on your computer
 
 **macOS (Homebrew):**
+
 ```bash
 brew tap mongodb/brew
 ```
+
 ```bash
 brew install mongodb-community
 ```
+
 ```bash
 brew services start mongodb-community
 ```
@@ -47,6 +50,7 @@ brew services start mongodb-community
 **Linux:** follow https://www.mongodb.com/docs/manual/administration/install-on-linux/
 
 **Docker (any OS):**
+
 ```bash
 docker run -d -p 27017:27017 --name goalforge-mongo mongo:8
 ```
@@ -82,11 +86,13 @@ This installs packages for both the frontend (`client/`) and the backend (`serve
 The server needs a `server/.env` file. Make it by copying the example:
 
 **macOS / Linux:**
+
 ```bash
 cp server/.env.example server/.env
 ```
 
 **Windows (Command Prompt):**
+
 ```bat
 copy server\.env.example server\.env
 ```
@@ -126,6 +132,7 @@ npm run dev
 ```
 
 This starts both parts:
+
 - API: http://localhost:5050 (check http://localhost:5050/api/health; it should say `"status":"ok"`)
 - **App: http://localhost:5173**, which is the one to open in your browser
 
@@ -135,10 +142,10 @@ Stop it with `Ctrl + C`. Next time, `npm run dev` is all you need (as long as Mo
 
 ## About AI: mock mode vs. live Gemini
 
-| | Mock mode (default, no key) | Live mode (`GEMINI_API_KEY` set) |
-| --- | --- | --- |
+|                                                             | Mock mode (default, no key)                                         | Live mode (`GEMINI_API_KEY` set)     |
+| ----------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------ |
 | Roadmap generation, "Break it down", adaptation suggestions | Deterministic sample output, labelled **"Mock AI · sample output"** | Real personalised output from Gemini |
-| Scheduling, Today recommendations, goal health, analytics | Same in both modes. These never use AI. | Same |
+| Scheduling, Today recommendations, goal health, analytics   | Same in both modes. These never use AI.                             | Same                                 |
 
 You can tell which mode you're in from the badge in the top-right of the app. After adding or removing a key, restart `npm run dev`.
 
@@ -151,9 +158,11 @@ If live AI returns an error about the model, set `GEMINI_MODEL` in `server/.env`
 ```bash
 npm test
 ```
+
 ```bash
 npm run lint
 ```
+
 ```bash
 npm run build
 ```
@@ -161,6 +170,7 @@ npm run build
 The first `npm test` downloads a small MongoDB binary for the test database, which can take a minute. If you already have MongoDB installed locally, you can skip the download:
 
 **macOS / Linux:**
+
 ```bash
 MONGOMS_SYSTEM_BINARY=$(which mongod) npm test
 ```
@@ -169,16 +179,18 @@ MONGOMS_SYSTEM_BINARY=$(which mongod) npm test
 
 ## Troubleshooting
 
-| Problem | Fix |
-| --- | --- |
-| `Invalid environment configuration: JWT_SECRET ...` | You skipped step 5, or the secret is shorter than 16 characters. |
-| `Could not connect to MongoDB` / `ECONNREFUSED 127.0.0.1:27017` | MongoDB isn't running. Start it (`brew services start mongodb-community`, the Windows "MongoDB" service, or `docker start goalforge-mongo`), or check your Atlas URI, password and IP allow-list. |
-| App loads but every page says it can't reach the server | The API isn't running. Look at the `[server]` lines in the terminal for the real error. |
-| `EADDRINUSE: address already in use :::5050` (or `5173`) | Another program is using that port. Close it, or change `PORT` in `server/.env`. If you change the API port, start the frontend with `VITE_DEV_API_TARGET=http://localhost:<new-port>` so it knows where the API is. |
-| "Too many attempts" when logging in | The login rate limit was hit. Wait 15 minutes, or restart `npm run dev`. |
-| `npm install` fails on `bcrypt` | Make sure you're on Node 20.19+ (`node -v`). Delete `node_modules` and `package-lock.json`, then run `npm install` again. |
-| Logged in but immediately sent back to login after `npm run seed` | Re-seeding recreates the demo user. Just log in again. |
-| Dates or "Today" look off by a day | Open **Settings** and check that your timezone is correct. |
+| Problem                                                                                           | Fix                                                                                                                                                                                                                  |
+| ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Invalid environment configuration: JWT_SECRET ...`                                               | You skipped step 5, or the secret is shorter than 16 characters.                                                                                                                                                     |
+| `Could not connect to MongoDB` / `ECONNREFUSED 127.0.0.1:27017`                                   | MongoDB isn't running. Start it (`brew services start mongodb-community`, the Windows "MongoDB" service, or `docker start goalforge-mongo`), or check your Atlas URI, password and IP allow-list.                    |
+| App loads but every page says it can't reach the server                                           | The API isn't running. Look at the `[server]` lines in the terminal for the real error.                                                                                                                              |
+| `EADDRINUSE: address already in use :::5050` (or `5173`)                                          | Another program is using that port. Close it, or change `PORT` in `server/.env`. If you change the API port, start the frontend with `VITE_DEV_API_TARGET=http://localhost:<new-port>` so it knows where the API is. |
+| "Too many attempts" when logging in                                                               | The login rate limit was hit. Wait 15 minutes, or restart `npm run dev`.                                                                                                                                             |
+| `npm install` fails on `bcrypt`                                                                   | Make sure you're on Node 20.19+ (`node -v`). Delete `node_modules` and `package-lock.json`, then run `npm install` again.                                                                                            |
+| Logged in but immediately sent back to login after `npm run seed`                                 | Re-seeding recreates the demo user. Just log in again.                                                                                                                                                               |
+| Live AI says "The AI service failed to respond"                                                   | The Gemini model may be overloaded (HTTP 503 "high demand") or retired for new keys. Set `GEMINI_MODEL` in `server/.env` to a lighter model such as `gemini-3.5-flash-lite` and restart `npm run dev`.               |
+| UI looks unstyled (huge icons, no layout) on Windows after copying `node_modules` from another OS | Tailwind's native binary for your OS is missing. Run `npm install --no-save @tailwindcss/oxide-win32-x64-msvc@<installed @tailwindcss/oxide version>`, or delete `node_modules` and run `npm install`.               |
+| Dates or "Today" look off by a day                                                                | Open **Settings** and check that your timezone is correct.                                                                                                                                                           |
 
 ---
 
